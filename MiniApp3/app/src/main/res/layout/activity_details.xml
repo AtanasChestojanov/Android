@@ -1,0 +1,60 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/details"
+    android:background="@color/boja2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/image_view_recipe"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/frilogo" />
+
+        <TextView
+            android:id="@+id/text_view_ingredients_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ingredients"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/text_view_ingredients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ingredient 1\nIngredient 2\nIngredient 3"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/text_view_instructions_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preparation Instructions"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/text_view_instructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 1: ...\nStep 2: ...\nStep 3: ..."
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/button_favorite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+</ScrollView>

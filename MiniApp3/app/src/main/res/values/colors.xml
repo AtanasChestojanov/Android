@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="background">#CCE599</color>
+    <color name="splashBackground">#feaf8e</color>
+    <color name="atanas">#9EA38A</color>
+    <color name="boja1">#e4fb5f</color>
+    <color name="boja2">#efdf8d</color>
+</resources>

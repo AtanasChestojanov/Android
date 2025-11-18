@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="titleColor">#8CFFE1C6</color>
+    <color name="progressBarColor">#E6616161</color>
+    <color name="durationColor">#CCFFE1C6</color>
+    <color name="moreHitsColor">#D9000000</color>
+</resources>

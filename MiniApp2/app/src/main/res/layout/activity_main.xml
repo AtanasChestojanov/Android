@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background1"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/songDuration"
+        android:layout_width="232dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/durationColor"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Duration: "
+        android:textAlignment="center"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="@color/black"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/songTitle" />
+
+<!--    <ImageView-->
+<!--        android:id="@+id/buttonPlay"-->
+<!--        android:layout_width="74dp"-->
+<!--        android:layout_height="85dp"-->
+<!--        android:layout_marginTop="40dp"-->
+<!--        android:onClick="playButtonCLick"-->
+<!--        app:layout_constraintEnd_toStartOf="@+id/buttonPause"-->
+<!--        app:layout_constraintHorizontal_bias="0.61"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/appTitle"-->
+<!--        app:srcCompat="@drawable/play" />-->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonPlay"
+        android:layout_width="74dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/moreHitsColor"
+        android:padding="13dp"
+        app:icon="@drawable/play"
+        app:iconSize="50dp"
+        app:layout_constraintEnd_toStartOf="@+id/buttonPause"
+        app:layout_constraintHorizontal_bias="0.61"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/appTitle"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonPause"
+        android:layout_width="74dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/moreHitsColor"
+        android:padding="13dp"
+        app:icon="@drawable/pause1"
+        app:iconSize="50dp"
+        app:layout_constraintEnd_toEndOf="@+id/appTitle"
+        app:layout_constraintStart_toStartOf="@+id/appTitle"
+        app:layout_constraintTop_toBottomOf="@+id/appTitle"
+        />
+
+<!--    <ImageView-->
+<!--        android:id="@+id/buttonPause"-->
+<!--        android:layout_width="74dp"-->
+<!--        android:layout_height="85dp"-->
+<!--        android:layout_marginTop="40dp"-->
+<!--        android:onClick="pauseButtonClick"-->
+<!--        app:layout_constraintEnd_toEndOf="@+id/appTitle"-->
+<!--        app:layout_constraintStart_toStartOf="@+id/appTitle"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/appTitle"-->
+<!--        app:srcCompat="@drawable/pause1" />-->
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="147dp"
+        android:layout_height="28dp"
+        android:fontFamily="sans-serif-condensed"
+        android:text="MINI APP 2"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.174" />
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="86dp"
+        android:layout_height="75dp"
+        app:layout_constraintBottom_toTopOf="@+id/appTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/musicplayer1" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonExit"
+        android:layout_width="74dp"
+        android:layout_height="85dp"
+        android:backgroundTint="@color/moreHitsColor"
+        android:padding="13dp"
+        app:icon="@drawable/poweroff3"
+        app:iconSize="50dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonPause"
+        />
+
+<!--    <ImageView-->
+<!--        android:id="@+id/buttonExit"-->
+<!--        android:layout_width="74dp"-->
+<!--        android:layout_height="85dp"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/buttonPause"-->
+<!--        app:srcCompat="@drawable/poweroff3" />-->
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonStop"
+        android:layout_width="74dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/moreHitsColor"
+        android:padding="13dp"
+        app:icon="@drawable/stop1"
+        app:iconSize="50dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.382"
+        app:layout_constraintStart_toEndOf="@+id/buttonPause"
+        app:layout_constraintTop_toBottomOf="@+id/appTitle"
+        />
+
+<!--    <ImageView-->
+<!--        android:id="@+id/buttonStop"-->
+<!--        android:layout_width="74dp"-->
+<!--        android:layout_height="85dp"-->
+<!--        android:layout_marginTop="40dp"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.382"-->
+<!--        app:layout_constraintStart_toEndOf="@+id/buttonPause"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/appTitle"-->
+<!--        app:srcCompat="@drawable/stop" />-->
+
+    <TextView
+        android:id="@+id/songTitle"
+        android:layout_width="382dp"
+        android:layout_height="41dp"
+        android:background="@color/titleColor"
+        android:fontFamily="sans-serif-condensed"
+        android:text="Title"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textColor="@color/black"
+        android:textStyle="italic"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.551"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonExit"
+        app:layout_constraintVertical_bias="0.59" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="276dp"
+        android:layout_height="27dp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/songTitle"
+        app:layout_constraintVertical_bias="0.601" />
+
+    <Button
+        android:id="@+id/buttonMoreHits"
+        android:layout_width="111dp"
+        android:layout_height="59dp"
+        android:text="MORE HITS!"
+        android:textAlignment="center"
+        android:textStyle="italic"
+        android:fontFamily="sans-serif-condensed"
+        app:layout_constraintBottom_toTopOf="@+id/songTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonExit"
+        app:layout_constraintVertical_bias="0.294" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
